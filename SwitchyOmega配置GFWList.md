@@ -1,7 +1,9 @@
 ### 1. 下载Omega备份配置文件
 [GFWList备份文件](https://github.com/imelonkid/SwitchyOmega/files/13327393/GFWList.json)
+
 ### 2. 将配置文件导入SwitchOmega
 <img width="1037" alt="image" src="https://github.com/imelonkid/SwitchyOmega/assets/88540395/3be8174e-65f7-4657-9dbe-14ce99d7ba3b">
+
 ### 3. 打开GFWed，配置网络设置
 <img width="1193" alt="image" src="https://github.com/imelonkid/SwitchyOmega/assets/88540395/dead5ec0-33b4-4efe-bd5a-87c29b172408">
 其中IP为127.0.0.1 端口为代理客户端端口，Clashx端口为7890
